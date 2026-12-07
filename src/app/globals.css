@@ -1,26 +1,58 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --brand-navy: #151B27;
+  --brand-navy-elevated: #1C2333;
+  --brand-gold: #B1884E;
+  --brand-gold-hover: #C49B62;
+  --brand-ivory: #F2EBDD;
+  --brand-cream: #FAF4E8;
+  --brand-sand: #E2D9C5;
+  --brand-taupe: #8A8275;
+  --brand-white: #FFFFFF;
+
+  --background: var(--brand-navy);
+  --foreground: var(--brand-white);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  --color-brand-navy: var(--brand-navy);
+  --color-brand-navy-elevated: var(--brand-navy-elevated);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-gold-hover: var(--brand-gold-hover);
+  --color-brand-ivory: var(--brand-ivory);
+  --color-brand-cream: var(--brand-cream);
+  --color-brand-sand: var(--brand-sand);
+  --color-brand-taupe: var(--brand-taupe);
+  --color-brand-white: var(--brand-white);
+
+  --font-sans: var(--font-montserrat), "Montserrat", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-serif-editorial), "Cormorant Garamond", Georgia, serif;
+  --font-editorial: var(--font-serif-editorial), "Cormorant Garamond", Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--brand-navy);
+  color: var(--brand-white);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--brand-gold);
+  color: var(--brand-navy);
+}
+
+::-moz-selection {
+  background-color: var(--brand-gold);
+  color: var(--brand-navy);
 }
