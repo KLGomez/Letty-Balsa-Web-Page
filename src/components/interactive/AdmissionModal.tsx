@@ -79,7 +79,7 @@ function resolvePresetProgram(
       tier: programs.emergencySessions.tier,
       title: programs.emergencySessions.title,
       investment: programs.emergencySessions.investment,
-      timeframe: `${programs.emergencySessions.bookingWindow} · Seguimiento ${programs.emergencySessions.followUpInvestment}`,
+      timeframe: `${programs.emergencySessions.bookingWindow} · ${programs.emergencySessions.followUpInvestment}`,
       rationale: programs.emergencySessions.description,
     };
   }
@@ -312,9 +312,7 @@ function AdmissionModalBody({
       lines.push(`Nombre / Rol / Empresa: ${trimmedName}`);
     }
 
-    lines.push(
-      `Línea de interés: ${activeOutcome.programName} (${activeOutcome.investment})`
-    );
+    lines.push(`Línea de interés: ${activeOutcome.programName}`);
 
     if (!activeOutcome.isPresetDirect) {
       if (selectedProfile) {
@@ -440,7 +438,7 @@ function AdmissionModalBody({
               <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.22em] text-brand-gold">
                 {presetProgram.tier}
               </span>
-              <span className="font-serif text-3xl text-brand-gold leading-none">
+              <span className="font-serif text-2xl sm:text-3xl text-brand-gold leading-none">
                 {presetProgram.investment}
               </span>
             </div>
@@ -688,7 +686,7 @@ function AdmissionModalBody({
                   ? "Línea seleccionada"
                   : "Recomendación estratégica"}
               </span>
-              <span className="font-serif text-3xl sm:text-4xl text-brand-gold leading-none">
+              <span className="font-serif text-2xl sm:text-3xl text-brand-gold leading-none">
                 {activeOutcome.investment}
               </span>
             </div>
@@ -703,6 +701,10 @@ function AdmissionModalBody({
 
             <p className="mt-4 font-sans text-sm font-light leading-relaxed text-brand-ivory/90">
               {activeOutcome.rationale}
+            </p>
+
+            <p className="mt-3 font-sans text-xs font-light text-brand-taupe">
+              Los honorarios vigentes se presentan por escrito tras la entrevista estratégica de diagnóstico.
             </p>
 
             {activeOutcome.secondaryOption && (

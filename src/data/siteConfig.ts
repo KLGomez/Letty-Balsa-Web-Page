@@ -163,9 +163,9 @@ export const siteConfig: SiteConfig = {
     },
     programas: {
       title:
-        "Programas, Inversiones y Condiciones | Letty Balsa — Conversation Meeting Point",
+        "Programas y Condiciones | Letty Balsa — Conversation Meeting Point",
       description:
-        "Elite VOICE — 30 días (USD 3.000), Paquetes 1:1 (desde USD 1.200), Emergency Sessions (USD 200 / h), Executive Strategy Division, Voice Foundations y Fluency Kits.",
+        "Elite VOICE — 30 días, Paquetes 1:1 personalizados, Emergency Sessions, Executive Strategy Division bajo NDA, Voice Foundations y Fluency Kits por industria.",
       canonical: "/programas",
     },
     sobreLetty: {
@@ -177,7 +177,7 @@ export const siteConfig: SiteConfig = {
     experiencias: {
       title: "Conversation Meeting Point Experiences | Veladas Invitation Only",
       description:
-        "Encuentros presenciales curados de 6 a 8 personas en inglés (ARS 50.000). Siete formatos y modalidad privada Host Your Own.",
+        "Encuentros presenciales curados de 6 a 8 personas en inglés bajo modalidad invitation only. Siete formatos y experiencia privada Host Your Own.",
       canonical: "/experiencias",
     },
   },

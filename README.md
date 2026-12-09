@@ -56,7 +56,7 @@ El layout raíz ([src/app/layout.tsx](src/app/layout.tsx)) envuelve todas las ru
 
 ### Coherencia Editorial
 - **Tipografía:** `Montserrat` para estructura e interfaz; `Cormorant Garamond` en itálica dorada (`#B1884E`) para acentos editoriales en titulares.
-- **Glosario de marca:** Se respetan estrictamente las grafías oficiales (`Letty Balsa`, `Conversation Meeting Point`, `VOICE METHOD®`, `Elite VOICE`, `Voice Foundations`, `Executive Performance Reset™`, `Emergency Sessions`, `Executive Strategy Division`, `Fluency Kits`) y el formato oficial de precios (`USD 1.200`, `USD 2.100`, `USD 3.000`, `USD 200 / h`, `USD 100`, `USD 1.000 / mes`, `USD 299`, `ARS 50.000`).
+- **Glosario de marca:** Se respetan estrictamente las grafías oficiales (`Letty Balsa`, `Conversation Meeting Point`, `VOICE METHOD®`, `Elite VOICE`, `Voice Foundations`, `Executive Performance Reset™`, `Emergency Sessions`, `Executive Strategy Division`, `Fluency Kits`) y el posicionamiento *private advisory* sin precios públicos expuestos.
 
 ---
 

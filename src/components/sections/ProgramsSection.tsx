@@ -73,7 +73,7 @@ export function ProgramsSection() {
                 </div>
 
                 <div className="lg:text-right shrink-0 border-t lg:border-t-0 lg:border-l border-brand-gold/25 pt-5 lg:pt-0 lg:pl-8">
-                  <p className="font-serif text-4xl sm:text-5xl text-brand-gold leading-none">
+                  <p className="font-serif text-3xl sm:text-4xl text-brand-gold leading-none">
                     {eliteVoice.investment}
                   </p>
                   <p className="mt-3 font-sans text-xs uppercase tracking-[0.18em] text-brand-ivory">
@@ -209,7 +209,7 @@ export function ProgramsSection() {
                             isFeatured ? "text-brand-navy" : "text-brand-gold"
                           }`}
                         >
-                          {pkg.hours} HORAS
+                          0{idx + 1} · 1:1 PERSONALIZADO
                         </span>
                         <span
                           className={`font-sans text-[11px] uppercase tracking-[0.16em] ${
@@ -222,21 +222,21 @@ export function ProgramsSection() {
                         </span>
                       </div>
 
+                      <p
+                        className={`mt-6 font-serif text-4xl sm:text-[2.75rem] leading-none ${
+                          isFeatured ? "text-brand-navy" : "text-brand-gold"
+                        }`}
+                      >
+                        {pkg.hours} horas
+                      </p>
+
                       <h4
-                        className={`mt-6 font-sans text-xl font-bold ${
+                        className={`mt-3 font-sans text-xl font-bold ${
                           isFeatured ? "text-brand-navy" : "text-brand-white"
                         }`}
                       >
                         {pkg.name}
                       </h4>
-
-                      <p
-                        className={`mt-3 font-serif text-4xl sm:text-[2.75rem] leading-none ${
-                          isFeatured ? "text-brand-navy" : "text-brand-gold"
-                        }`}
-                      >
-                        {pkg.investment}
-                      </p>
 
                       <p
                         className={`mt-3 font-sans text-xs uppercase tracking-[0.16em] ${

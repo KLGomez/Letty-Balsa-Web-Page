@@ -522,7 +522,7 @@ export const landingContent: LandingContent = {
       eyebrow: "ARQUITECTURA DE ENTRENAMIENTO",
       headline: {
         prefix: "Programas,",
-        accent: "inversiones",
+        accent: "modalidades",
         suffix: "y condiciones claras.",
       },
       subtitle:
@@ -627,7 +627,7 @@ export const landingContent: LandingContent = {
         {
           id: "elite-voice",
           title: "Elite VOICE — 30 días",
-          investment: "USD 3.000",
+          investment: "30 días · 1:1",
           summary:
             "Inmersión intensiva 1:1 con 30 packs diarios, 4 Stages, Pack 29 (CV) y Pack 30 (Personal Pitch).",
           ctaLabel: "Ver programa",
@@ -636,16 +636,16 @@ export const landingContent: LandingContent = {
         {
           id: "paquetes-1-a-1",
           title: "Paquetes 1:1 Personalizados",
-          investment: "Desde USD 1.200",
+          investment: "10 · 20 · 30 h",
           summary:
-            "10 h (USD 1.200), 20 h (USD 2.100) o 30 h (USD 3.000) con agenda flexible a 30, 40 o 70 días.",
+            "Bloques personalizados de 10, 20 o 30 horas con agenda flexible a 30, 40 o 70 días.",
           ctaLabel: "Comparar paquetes",
           href: "/programas#paquetes-1-a-1",
         },
         {
           id: "emergency-sessions",
           title: "Emergency Sessions",
-          investment: "USD 200 / h",
+          investment: "Hasta 48 h",
           summary:
             "Intervención de 60 minutos hasta 48 h antes de un evento crítico. Incluye Executive Performance Reset™.",
           ctaLabel: "Ver protocolo",
@@ -654,7 +654,7 @@ export const landingContent: LandingContent = {
         {
           id: "executive-strategy-division",
           title: "Executive Strategy Division",
-          investment: "A medida",
+          investment: "A medida · NDA",
           summary:
             "Diseño de narrativa, defensa ante board y gestión de crisis bajo NDA (nivel B2/C1).",
           ctaLabel: "Consultar línea",
@@ -664,15 +664,15 @@ export const landingContent: LandingContent = {
       complementaryLabel: "Líneas complementarias",
       complementaryLinks: [
         {
-          label: "Voice Foundations (A2 → B1 · USD 1.000 / mes)",
+          label: "Voice Foundations (A2 → B1 · Grupos reducidos)",
           href: "/programas#voice-foundations",
         },
         {
-          label: "Fluency Kits por industria (USD 299)",
+          label: "Fluency Kits por industria (Material digital)",
           href: "/programas#fluency-kits",
         },
         {
-          label: "Conversation Meeting Point Experiences (ARS 50.000)",
+          label: "Conversation Meeting Point Experiences (Invitation only)",
           href: "/experiencias",
         },
       ],
@@ -1039,9 +1039,9 @@ export const landingContent: LandingContent = {
       title: "Elite VOICE — 30 días",
       subtitle:
         "Treinta días intensivos para desbloquear fluidez, autoridad y ejecución oral en inglés.",
-      investment: "USD 3.000",
+      investment: "Bajo admisión",
       paymentScheme:
-        "Esquema 50 / 50 (50% al confirmar reserva, 50% antes del cierre de la primera semana)",
+        "Propuesta personalizada tras diagnóstico · Esquema 50 / 50",
       duration: "30 días intensivos",
       prerequisite: "Nivel mínimo B1+ confirmado en diagnóstico previo",
       description:
@@ -1108,9 +1108,9 @@ export const landingContent: LandingContent = {
           id: "paquete-10h",
           name: "Paquete 10 horas",
           hours: 10,
-          investment: "USD 1.200",
+          investment: "Bajo admisión",
           window: "Ventana de 30 días",
-          paymentScheme: "Esquema 50 / 50",
+          paymentScheme: "Propuesta en entrevista · Esquema 50 / 50",
           idealFor:
             "Objetivo puntual: preparación de entrevista o desbloqueo inicial (capas V y O).",
           ctaLabel: "Elegir Paquete 10 h",
@@ -1120,9 +1120,9 @@ export const landingContent: LandingContent = {
           id: "paquete-20h",
           name: "Paquete 20 horas",
           hours: 20,
-          investment: "USD 2.100",
+          investment: "Bajo admisión",
           window: "Ventana de 40 días",
-          paymentScheme: "Esquema 50 / 50",
+          paymentScheme: "Propuesta en entrevista · Esquema 50 / 50",
           idealFor:
             "Transformación sostenida: recorre V-O-I-C en profundidad y aplica la capa E en tus escenarios reales.",
           ctaLabel: "Elegir Paquete 20 h",
@@ -1132,9 +1132,9 @@ export const landingContent: LandingContent = {
           id: "paquete-30h",
           name: "Paquete 30 horas",
           hours: 30,
-          investment: "USD 3.000",
+          investment: "Bajo admisión",
           window: "Ventana de 70 días",
-          paymentScheme: "Esquema 50 / 50",
+          paymentScheme: "Propuesta en entrevista · Esquema 50 / 50",
           idealFor:
             "Transformación integral de las cinco capas V-O-I-C-E para líderes con múltiples instancias críticas.",
           ctaLabel: "Elegir Paquete 30 h",
@@ -1146,10 +1146,10 @@ export const landingContent: LandingContent = {
       id: "emergency-sessions",
       tier: "HIGH TICKET · URGENCIA ESTRATÉGICA",
       title: "Emergency Sessions",
-      investment: "USD 200 / h",
-      followUpInvestment: "USD 100",
+      investment: "60 minutos",
+      followUpInvestment: "Seguimiento disponible",
       bookingWindow: "Reservable hasta 48 horas antes del evento",
-      paymentPolicy: "Pago anticipado obligatorio para confirmar agenda",
+      paymentPolicy: "Pago anticipado obligatorio · Valor vigente confirmado al reservar",
       subtitle:
         "Intervención de alta precisión para eventos críticos inminentes.",
       description:
@@ -1157,8 +1157,8 @@ export const landingContent: LandingContent = {
       includesProtocol:
         "Incluye el protocolo propietario Executive Performance Reset™ para el día del evento.",
       highlights: [
-        "Sesión 1:1 de 60 minutos con Letty Balsa (USD 200 / h)",
-        "Seguimiento vinculado al mismo evento a USD 100 por sesión",
+        "Sesión 1:1 de 60 minutos con Letty Balsa",
+        "Sesiones de seguimiento pre o post evento vinculadas al mismo caso",
         "Frases ancla, simulación real y protocolo de ejecución personal",
       ],
       ctaLabel: "Reservar Emergency Session",
@@ -1185,9 +1185,9 @@ export const landingContent: LandingContent = {
     },
     voiceFoundations: {
       id: "voice-foundations",
-      tier: "LOW / MID TICKET · PROGRAMA PREPARATORIO",
+      tier: "PROGRAMA PREPARATORIO · GRUPOS REDUCIDOS",
       title: "Voice Foundations",
-      investment: "USD 1.000 / mes",
+      investment: "Mensual · Admisión previa",
       format: "Grupos reducidos de 5 a 6 personas · 2 encuentros por semana",
       targetLevel: "Niveles A2 → B1",
       description:
@@ -1201,10 +1201,10 @@ export const landingContent: LandingContent = {
     },
     fluencyKits: {
       id: "fluency-kits",
-      tier: "LOW TICKET · MATERIAL POR INDUSTRIA",
+      tier: "MATERIAL ESPECIALIZADO POR INDUSTRIA",
       title: "Fluency Kits",
-      investment: "USD 299",
-      format: "Producto digital por industria · Entrega inmediata",
+      investment: "Entrega digital",
+      format: "Producto digital por industria · Acceso inmediato",
       description:
         "Material especializado íntegramente en inglés para dominar vocabulario técnico en conversación oral real, no en lectura pasiva.",
       kitStructure: [
@@ -1369,7 +1369,7 @@ export const landingContent: LandingContent = {
       "No estás practicando inglés. Estás viviendo una situación real en la que la conversación aparece sola.",
     description:
       "Encuentros presenciales curados —invitation only— donde el inglés se convierte en el vehículo natural para conversar con personas afines en entornos elegidos.",
-    investment: "ARS 50.000",
+    investment: "Por invitación",
     accessModel: "Invitation only · Curaduría humana de invitados",
     groupParameters:
       "Grupos íntimos de 6 a 8 personas (mínimo 4, máximo 10) · Nivel mínimo B1+",
@@ -1460,9 +1460,9 @@ export const landingContent: LandingContent = {
       },
       {
         number: "03",
-        title: "Esquema 50% / 50%",
+        title: "Esquema 50% / 50% y honorarios claros",
         summary:
-          "En Elite VOICE y paquetes 1:1 se abona 50% al confirmar y 50% antes de cerrar la primera semana. Emergency Sessions, Voice Foundations y Fluency Kits requieren pago anticipado.",
+          "Los honorarios vigentes se informan por escrito tras la entrevista estratégica. En Elite VOICE y paquetes 1:1 se abona 50% al confirmar y 50% antes de cerrar la primera semana; las demás líneas requieren pago anticipado.",
       },
       {
         number: "04",
@@ -1489,9 +1489,9 @@ export const landingContent: LandingContent = {
           "Las sesiones 1:1 son online (Zoom, Google Meet o plataforma preferida) con participantes en Argentina, América Latina, Estados Unidos y Europa. Las experiencias presenciales se realizan en Buenos Aires y zona norte.",
       },
       {
-        question: "¿Cómo se realizan los pagos y la facturación?",
+        question: "¿Cómo se informan los honorarios y se realizan los pagos?",
         answer:
-          "Transferencia bancaria internacional en USD, transferencia local al tipo de cambio del día, PayPal y facturación local o invoice internacional en USD para empresas.",
+          "Los valores vigentes se presentan en propuesta escrita tras la entrevista estratégica o al solicitar invitación. Se aceptan transferencia bancaria internacional, transferencia local al tipo de cambio del día, PayPal y facturación local o invoice internacional para empresas.",
       },
       {
         question: "¿Qué ocurre si debo reprogramar una sesión?",
@@ -1601,18 +1601,18 @@ export const landingContent: LandingContent = {
         INMEDIATA_14D: {
           programId: "voice-foundations",
           programName: "Voice Foundations + Preparación Puntual",
-          investment: "USD 1.000 / mes",
+          investment: "Mensual · Admisión previa",
           timeframe: "2 encuentros por semana · Grupos de 5 a 6 personas",
           rationale:
             "Antes de someterte a entrenamiento intensivo bajo presión, necesitás construir una base oral sólida desde A2 hacia B1 con activación vocal y estructura guiada.",
           nextStepCta: "Solicitar entrevista de nivelación",
           secondaryOption:
-            "Complemento sugerido: Fluency Kit específico de tu industria (USD 299).",
+            "Complemento sugerido: Fluency Kit específico de tu industria.",
         },
         INTENSIVA_30D: {
           programId: "voice-foundations",
           programName: "Voice Foundations",
-          investment: "USD 1.000 / mes",
+          investment: "Mensual · Admisión previa",
           timeframe: "Mensual renovable · 2 encuentros por semana",
           rationale:
             "Elite VOICE exige nivel B1+ confirmado por integridad técnica. Voice Foundations construye en grupos reducidos la base necesaria para dar el salto al entrenamiento intensivo.",
@@ -1621,7 +1621,7 @@ export const landingContent: LandingContent = {
         SOSTENIDA_AGENDA: {
           programId: "voice-foundations",
           programName: "Voice Foundations",
-          investment: "USD 1.000 / mes",
+          investment: "Mensual · Admisión previa",
           timeframe: "Mensual renovable · Grupos curados",
           rationale:
             "Te permite activar la voz, incorporar vocabulario profesional esencial y eliminar el miedo inicial antes de pasar a un formato 1:1.",
@@ -1630,8 +1630,8 @@ export const landingContent: LandingContent = {
         INDUSTRIA_O_EXPERIENCIA: {
           programId: "fluency-kits",
           programName: "Fluency Kits + Voice Foundations",
-          investment: "USD 299 (Kit) / USD 1.000 / mes",
-          timeframe: "Entrega digital inmediata + encuentros grupales",
+          investment: "Digital + Grupos curados",
+          timeframe: "Entrega digital + encuentros grupales",
           rationale:
             "Combiná terminología real de tu industria con un grupo preparatorio curado por nivel para ganar fluidez funcional sin frustración.",
           nextStepCta: "Solicitar diagnóstico de nivel",
@@ -1641,8 +1641,8 @@ export const landingContent: LandingContent = {
         INMEDIATA_14D: {
           programId: "emergency-sessions",
           programName: "Emergency Sessions",
-          investment: "USD 200 / h",
-          timeframe: "Sesión de 60 min hasta 48h antes · Seguimiento USD 100",
+          investment: "Sesión 60 minutos",
+          timeframe: "Hasta 48 h antes del evento · Seguimiento disponible",
           rationale:
             "Tu prioridad es ejecutar con presencia el evento de los próximos días. Activamos voz, simulamos el escenario real y te llevás el protocolo Executive Performance Reset™.",
           nextStepCta: "Reservar Emergency Session",
@@ -1652,7 +1652,7 @@ export const landingContent: LandingContent = {
         INTENSIVA_30D: {
           programId: "elite-voice",
           programName: "Elite VOICE — 30 días",
-          investment: "USD 3.000",
+          investment: "Bajo admisión",
           timeframe: "30 días intensivos · 4 Stages + Pack 29 y Pack 30",
           rationale:
             "Ya tenés la base lingüística (B1+). En 30 días de entrenamiento diario con las cinco capas V-O-I-C-E transformás el inglés pasivo en voz disponible y cerrás con CV y Personal Pitch.",
@@ -1661,19 +1661,19 @@ export const landingContent: LandingContent = {
         SOSTENIDA_AGENDA: {
           programId: "paquete-20h",
           programName: "Paquete 20 horas (o Paquete 10 horas)",
-          investment: "USD 2.100",
+          investment: "Bajo admisión",
           timeframe: "Ventana de 40 días · Esquema 50 / 50",
           rationale:
             "Si tu agenda ejecutiva requiere flexibilidad sin perder continuidad neurológica, 20 horas 1:1 con Letty Balsa te permiten trabajar V-O-I-C en profundidad y ejecutar en E.",
           nextStepCta: "Evaluar Paquete 20 horas en entrevista",
           secondaryOption:
-            "Para un objetivo acotado de entrada: Paquete 10 horas (USD 1.200 · 30 días).",
+            "Para un objetivo acotado de entrada: Paquete 10 horas (ventana de 30 días).",
         },
         INDUSTRIA_O_EXPERIENCIA: {
           programId: "fluency-kits-experiences",
           programName: "Fluency Kits o Conversation Meeting Point Experiences",
-          investment: "USD 299 / ARS 50.000",
-          timeframe: "Digital inmediato / Veladas presenciales invitation only",
+          investment: "Digital / Por invitación",
+          timeframe: "Entrega digital / Veladas presenciales invitation only",
           rationale:
             "Podés incorporar vocabulario oral exacto de tu sector o vivir el inglés en una mesa curada de 6 a 8 personas antes de iniciar un paquete 1:1.",
           nextStepCta: "Consultar disponibilidad",
@@ -1683,7 +1683,7 @@ export const landingContent: LandingContent = {
         INMEDIATA_14D: {
           programId: "emergency-or-esd",
           programName: "Emergency Sessions / Executive Strategy Division",
-          investment: "USD 200 / h (o A medida)",
+          investment: "A medida · Prioridad",
           timeframe: "Intervención inmediata · Confidencialidad absoluta",
           rationale:
             "Con base B2/C1, el foco no está en el idioma sino en la estrategia bajo presión: Q&A Simulation, manejo de objeciones, framing y Executive Performance Reset™.",
@@ -1692,7 +1692,7 @@ export const landingContent: LandingContent = {
         INTENSIVA_30D: {
           programId: "elite-voice",
           programName: "Elite VOICE — 30 días",
-          investment: "USD 3.000",
+          investment: "Bajo admisión",
           timeframe: "30 días intensivos · Foco en Stage 3 & Stage 4",
           rationale:
             "Acelerá hacia precisión ejecutiva, autoridad en reuniones globales, Pack 29 (CV in English) y Pack 30 (Personal Pitch grabado).",
@@ -1701,7 +1701,7 @@ export const landingContent: LandingContent = {
         SOSTENIDA_AGENDA: {
           programId: "paquete-30h-or-esd",
           programName: "Paquete 30 horas / Executive Strategy Division",
-          investment: "USD 3.000 / A medida",
+          investment: "Bajo admisión / A medida",
           timeframe: "Ventana de 70 días · Propuesta bespoke con NDA",
           rationale:
             "Para decisiones de alto impacto, negociaciones internacionales o liderazgo regional sostenido, trabajamos las cinco capas al máximo nivel o diseñamos la estrategia comunicacional a medida.",
@@ -1710,7 +1710,7 @@ export const landingContent: LandingContent = {
         INDUSTRIA_O_EXPERIENCIA: {
           programId: "conversation-meeting-point-experiences",
           programName: "Conversation Meeting Point Experiences + Fluency Kits",
-          investment: "ARS 50.000 / USD 299",
+          investment: "Por invitación / Digital",
           timeframe: "Ediciones curadas · Presencial / Digital",
           rationale:
             "Mantené tu inglés activo en entornos de alto nivel (Wine Tasting, Breakfast Session, High Tea) o dominá el registro oral exacto de tu próximo escenario sectorial.",
