@@ -49,7 +49,7 @@ export function HomeProgramsSummarySection() {
                 >
                   <div>
                     <p
-                      className={`font-serif text-3xl leading-none ${
+                      className={`font-serif text-2xl sm:text-[1.75rem] leading-tight ${
                         isHighlighted ? "text-brand-navy" : "text-brand-gold"
                       }`}
                     >

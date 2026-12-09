@@ -20,7 +20,7 @@ export function ExperiencesSection() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <SectionDivider
           label={experiences.eyebrow}
-          rightLabel={experiences.investment}
+          rightLabel="INVITATION ONLY"
           theme="light"
           className="mb-12 sm:mb-16"
         />
@@ -49,7 +49,7 @@ export function ExperiencesSection() {
               <div className="mt-7 grid grid-cols-1 sm:grid-cols-2 gap-4 border-t border-b border-brand-sand py-5">
                 <div>
                   <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.2em] text-brand-taupe">
-                    Inversión por encuentro
+                    Modalidad de acceso
                   </span>
                   <p className="mt-1 font-serif text-3xl text-brand-navy leading-none">
                     {experiences.investment}
